@@ -35,4 +35,4 @@
 Based in **Spain** | Open to **remote contract work (B2B / C2C)**
 
 - **Email:** `eizi.behzad@gmail.com`
-- **LinkedIn:** [linkedin.com/in/behzadiziy](https://www.linkedin.com/in/behzadiziy)
+- **LinkedIn:** [linkedin.com/in/behzad-eizi](https://www.linkedin.com/in/behzad-eizi)
